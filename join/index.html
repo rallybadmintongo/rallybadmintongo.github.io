@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<link rel="icon" type="image/png" href="../app-icon.png?v=b02cc9c5">
+<link rel="apple-touch-icon" href="../app-icon.png?v=b02cc9c5">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="用 Rally 羽球計分加入錦標賽。">
+<title>加入錦標賽｜Rally 羽球計分</title>
+<style>*{box-sizing:border-box}
+html{color-scheme:light;min-height:100%}
+body{margin:0;min-height:100vh;background:radial-gradient(circle at 8% 5%,rgba(255,220,90,.22),transparent 24%),linear-gradient(135deg,#007aff 0%,#2bb8ad 58%,#4fc9a3 100%);background-attachment:fixed;color:#18354d;font:17px/1.85 system-ui,-apple-system,"Noto Sans TC",sans-serif}
+body::before{content:"";position:fixed;inset:9% 16%;border:2px solid rgba(255,255,255,.17);border-radius:34px;transform:rotate(-8deg);pointer-events:none;z-index:-1}
+a{color:#075d94;text-underline-offset:.22em;overflow-wrap:anywhere}
+a:hover{color:#03446e}
+a:focus-visible{outline:3px solid #f0b800;outline-offset:4px}
+header,main,footer{max-width:880px;margin:auto;padding:28px 24px}
+header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px;padding-top:32px;padding-bottom:32px}
+header>a{display:flex;align-items:center;gap:14px;color:#fff;font-size:26px;font-weight:800;text-decoration:none;text-shadow:0 2px 4px rgba(0,35,76,.2)}
+header>a:hover{color:#fff}
+header img{width:64px;height:64px;border-radius:17px;border:1px solid rgba(255,255,255,.65);box-shadow:0 8px 22px rgba(0,43,85,.18)}
+nav{display:flex;align-items:center;flex-wrap:wrap;gap:18px;padding:9px 16px;border:1px solid rgba(255,255,255,.25);border-radius:22px;background:rgba(8,45,76,.76)}
+nav a,nav a:hover{color:#fff}
+nav a[aria-current=page]{font-weight:750;text-decoration-color:#ffdb58;text-decoration-thickness:3px}
+main{background:#fff;border:1px solid rgba(255,255,255,.75);border-radius:28px;padding:34px;margin-bottom:20px;box-shadow:0 18px 55px rgba(0,55,85,.13)}
+h1{font-size:clamp(28px,5vw,38px);line-height:1.35;margin:0 0 14px;letter-spacing:-.02em;color:#15344f}
+h2{font-size:23px;margin-top:32px;line-height:1.5;color:#125978}
+h3{font-size:19px;margin-top:24px}
+p,ul,ol{margin:12px 0}
+li+li{margin-top:8px}
+.meta{color:#53677b;font-size:14px}
+footer{text-align:center;color:#15344f;font-size:14px;font-weight:500}
+footer a{color:#103b5c}
+.skip{position:absolute;left:16px;top:-80px}
+.skip:focus{top:10px;background:#fff;padding:8px;z-index:2}
+@media(max-width:600px){body{font-size:16px}header,footer{padding:22px 20px}header>a{font-size:24px}header img{width:56px;height:56px;border-radius:15px}nav{gap:16px;font-size:14px}main{margin:0 12px 12px;padding:24px 20px;border-radius:22px}}
+</style>
+<style>
+.code{display:inline-block;margin:6px 0 4px;padding:8px 18px;border-radius:14px;background:#eef7fb;color:#15344f;font:700 26px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.08em;overflow-wrap:anywhere}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0 8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border-radius:14px;font-weight:750;text-decoration:none}
+.btn.primary,.btn.primary:hover{background:#007aff;color:#fff}
+.btn.secondary,.btn.secondary:hover{background:#15344f;color:#fff}
+.soon{color:#53677b;font-weight:600}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳至主要內容</a>
+<header><a href="../"><img src="../app-icon.png?v=b02cc9c5" alt="" width="64" height="64">Rally 羽球計分</a><nav aria-label="主要導覽"><a href="../">支援</a><a href="../privacy.html">隱私政策</a></nav></header>
+<main id="main"><h1>加入錦標賽</h1>
+<p class="meta">Rally 羽球計分 · 錦標賽邀請</p>
+<section id="valid" hidden>
+<p>你收到一個錦標賽邀請，邀請碼：</p>
+<p><span class="code" id="code"></span></p>
+<p>已安裝 Rally：點「在 App 中開啟」，App 會開啟加入頁並自動填入邀請碼。私人賽事送出申請後，需等主辦者核准。</p>
+<div class="actions">
+<a class="btn primary" id="open-app" href="#">在 App 中開啟</a>
+<a class="btn secondary" id="download" href="#" hidden>下載 App</a>
+</div>
+<p class="soon" id="coming-soon" hidden>App 即將上架 App Store，敬請期待。</p>
+<p>尚未安裝：先下載 Rally，登入後到「錦標賽 → 加入錦標賽」輸入上面的邀請碼。</p>
+</section>
+<section id="invalid" hidden>
+<p>這個連結沒有有效的邀請碼。請向分享者確認連結是否完整，或在 Rally App 的「錦標賽 → 加入錦標賽」直接輸入 12 位邀請碼。</p>
+</section></main>
+<footer>© 2026 Rally 羽球計分 · <a href="mailto:rally.badminton.go@gmail.com">聯絡我們</a></footer>
+<script>
+// App Store 上架後填入數字 App ID（例如 "1234567890"）；空字串時隱藏下載按鈕並顯示「即將上架」。
+const APP_STORE_ID = "";
+(function () {
+  // 邀請碼一律為 12 位英數字；其餘內容不顯示、不組進連結。
+  const raw = new URLSearchParams(location.search).get("code") || "";
+  const code = /^[A-Za-z0-9]{12}$/.test(raw) ? raw : "";
+  if (!code) { document.getElementById("invalid").hidden = false; return; }
+  document.getElementById("valid").hidden = false;
+  document.getElementById("code").textContent = code;
+  document.getElementById("open-app").href = "badmintonscorer://join/" + encodeURIComponent(code);
+  if (/^[0-9]+$/.test(APP_STORE_ID)) {
+    const download = document.getElementById("download");
+    download.href = "https://apps.apple.com/app/id" + APP_STORE_ID;
+    download.hidden = false;
+  } else {
+    document.getElementById("coming-soon").hidden = false;
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "XMYYUGVLR8.com.leowu.RallyBadminton"
+        ],
+        "components": [
+          {
+            "/": "/join/*",
+            "comment": "錦標賽分享連結"
+          }
+        ]
+      }
+    ]
+  }
+}
